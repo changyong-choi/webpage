@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="News and announcements from the SEL ASIA+">
+  <title>News | SEL ASIA+</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+  <script src="scripts/theme-init.js"></script>
+</head>
+<body>
+
+  <header id="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="site-logo">
+        <img src="assets/images/logo.png" alt="SEL ASIA+ logo" width="48" height="48">
+        <span class="site-title">SEL ASIA+</span>
+      </a>
+      <div class="header-actions">
+        <nav id="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="news.html" aria-current="page">News</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        </nav>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false">
+          <svg class="theme-toggle-icon theme-icon-moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="theme-toggle-icon theme-icon-sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <header class="page-header">
+      <h1>News</h1>
+      <p>Updates on workshops, research findings, and program announcements.</p>
+    </header>
+
+    <nav aria-label="News categories">
+      <ul>
+        <li><a href="#notice">Announcements</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#press">Press</a></li>
+      </ul>
+    </nav>
+
+    <section id="notice" aria-labelledby="notice-heading">
+      <h2 id="notice-heading">Announcements</h2>
+
+      <article id="post-001" class="news-post">
+        <header>
+          <h3>Registration Open: 2026 Educator SEL Workshop</h3>
+          <time datetime="2026-06-15">Jun 15, 2026</time>
+        </header>
+        <p>One-day workshops for educators in July and August. Limited to 30 participants.</p>
+        <a href="contact.html">Register</a>
+      </article>
+
+      <article id="post-002" class="news-post">
+        <header>
+          <h3>Middle School SEL Pilot Results Released</h3>
+          <time datetime="2026-05-20">May 20, 2026</time>
+        </header>
+        <p>One-year pilot at [Example Middle School] shows significant gains in student social-emotional competence.</p>
+      </article>
+    </section>
+
+    <section id="events" aria-labelledby="events-heading">
+      <h2 id="events-heading">Events</h2>
+      <article class="news-post">
+        <header>
+          <h3>2026 SEL Research Symposium</h3>
+          <time datetime="2026-09-10">Sep 10, 2026</time>
+        </header>
+        <p>Location: [University Name] | Theme: The Future of School-Based SEL</p>
+      </article>
+    </section>
+
+    <section id="press" aria-labelledby="press-heading">
+      <h2 id="press-heading">Press</h2>
+      <ul>
+        <li>
+          <time datetime="2026-04-10">Apr 10, 2026</time>
+          <a href="#">[Daily News] Social-Emotional Learning Moves Into Classrooms</a>
+        </li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer id="site-footer">
+    <div class="footer-inner">
+      <p class="footer-copy">&copy; 2026 SEL ASIA+</p>
+    </div>
+  </footer>
+
+  <script src="scripts/main.js"></script>
+</body>
+</html>

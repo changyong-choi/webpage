@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact the SEL ASIA+ for programs, research, and resources">
+  <title>Contact | SEL ASIA+</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+  <script src="scripts/theme-init.js"></script>
+</head>
+<body>
+
+  <header id="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="site-logo">
+        <img src="assets/images/logo.png" alt="SEL ASIA+ logo" width="48" height="48">
+        <span class="site-title">SEL ASIA+</span>
+      </a>
+      <div class="header-actions">
+        <nav id="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+        </nav>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false">
+          <svg class="theme-toggle-icon theme-icon-moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="theme-toggle-icon theme-icon-sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <header class="page-header">
+      <h1>Contact Us</h1>
+      <p>Reach out for program registration, research collaboration, or resource requests.</p>
+    </header>
+
+    <section id="contact-info" aria-labelledby="contact-info-heading">
+      <h2 id="contact-info-heading">Contact Information</h2>
+      <address>
+        <p>Affiliation: [University Name], [Research Institute]</p>
+        <p>Address: 123 Example Street, City, State 00000</p>
+        <p>Email: <a href="mailto:sel-research@example.edu">sel-research@example.edu</a></p>
+        <p>Phone: <a href="tel:+1-555-123-4567">+1 (555) 123-4567</a></p>
+        <p>Office Hours: Monday–Friday, 9:00 AM–6:00 PM</p>
+      </address>
+    </section>
+
+    <section id="contact-form" aria-labelledby="contact-form-heading">
+      <h2 id="contact-form-heading">Online Inquiry</h2>
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Inquiry Details</legend>
+
+          <p>
+            <label for="inquiry-type">Inquiry Type</label>
+            <select id="inquiry-type" name="inquiry_type" required>
+              <option value="">Please select</option>
+              <option value="program">Program Registration</option>
+              <option value="workshop">Educator Workshop</option>
+              <option value="research">Research Collaboration</option>
+              <option value="resources">Resource Request</option>
+              <option value="other">Other</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required autocomplete="name">
+          </p>
+
+          <p>
+            <label for="organization">Organization (School / Institution)</label>
+            <input type="text" id="organization" name="organization" autocomplete="organization">
+          </p>
+
+          <p>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required autocomplete="email">
+          </p>
+
+          <p>
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel">
+          </p>
+
+          <p>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+          </p>
+
+          <p>
+            <input type="checkbox" id="privacy" name="privacy" required>
+            <label for="privacy">I agree to the collection and use of my personal information.</label>
+          </p>
+
+          <p>
+            <button type="submit">Send Inquiry</button>
+          </p>
+        </fieldset>
+      </form>
+    </section>
+
+    <section id="faq" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">Frequently Asked Questions</h2>
+      <dl>
+        <dt>How do I register for an educator workshop?</dt>
+        <dd>Select "Educator Workshop" in the form above or contact us by email.</dd>
+        <dt>Are resources free to use?</dt>
+        <dd>Non-commercial educational use is free. Commercial use requires separate agreement.</dd>
+      </dl>
+    </section>
+
+  </main>
+
+  <footer id="site-footer">
+    <div class="footer-inner">
+      <p class="footer-copy">&copy; 2026 SEL ASIA+</p>
+    </div>
+  </footer>
+
+  <script src="scripts/main.js"></script>
+</body>
+</html>

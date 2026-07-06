@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Research and support for social-emotional competence and social-emotional learning (SEL) for children, youth, and educators">
+  <title>SEL ASIA+ | Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/splash.css">
+  <script src="scripts/theme-init.js"></script>
+</head>
+<body class="splash-active">
+
+  <!-- ========== Splash / Business Card Gate ========== -->
+  <div id="splash-gate" role="dialog" aria-modal="true" aria-label="Welcome to SEL ASIA+">
+    <div class="splash-backdrop" aria-hidden="true"></div>
+
+    <div class="splash-scene">
+      <div class="business-card" id="business-card">
+        <div class="card-face card-front">
+          <div class="card-layer card-corner card-corner-tl" aria-hidden="true"></div>
+          <div class="card-layer card-corner card-corner-br" aria-hidden="true"></div>
+          <div class="card-layer card-logo-wrap">
+            <img src="assets/images/logo.png" alt="" class="card-logo" width="64" height="64">
+          </div>
+          <div class="card-layer card-title-wrap">
+            <h1 class="card-title">SEL ASIA+</h1>
+          </div>
+          <div class="card-layer card-tagline-wrap">
+            <p class="card-tagline">Social-Emotional Learning for Asia</p>
+          </div>
+          <div class="card-layer card-accent" aria-hidden="true"></div>
+        </div>
+
+        <div class="card-face card-back">
+          <p class="card-back-lead">Research, programs, and resources for children, youth, and educators.</p>
+          <p class="card-back-detail">Evidence-based SEL for schools across Asia and beyond.</p>
+          <button type="button" id="enter-site-btn" class="btn btn-primary splash-enter-btn" disabled>
+            Enter SEL ASIA+
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <p class="splash-scroll-hint" aria-hidden="true">
+      <span class="splash-scroll-icon">↓</span>
+      Scroll to flip
+    </p>
+  </div>
+
+  <!-- ========== Header / Global Navigation ========== -->
+  <header id="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="site-logo">
+        <img src="assets/images/logo.png" alt="SEL ASIA+ logo" width="48" height="48">
+        <span class="site-title">SEL ASIA+</span>
+      </a>
+
+      <div class="header-actions">
+        <nav id="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        </nav>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false">
+          <svg class="theme-toggle-icon theme-icon-moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="theme-toggle-icon theme-icon-sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ========== Hero / Intro Banner ========== -->
+    <section id="hero" aria-labelledby="hero-heading">
+      <div class="hero-inner">
+        <h1 id="hero-heading">Building Social-Emotional Competence for Children, Youth, and Educators</h1>
+        <p class="hero-lead">
+          Our research team studies Social-Emotional Learning (SEL) in school settings and develops
+          evidence-based programs and resources for children, youth, and teachers.
+        </p>
+        <div class="hero-actions">
+          <a href="programs.html" class="btn btn-primary">View Programs</a>
+          <a href="resources.html" class="btn btn-secondary">Educator Resources</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Audience Quick Links ========== -->
+    <section id="audience" aria-labelledby="audience-heading">
+      <h2 id="audience-heading">Who Is This For?</h2>
+      <div class="audience-grid">
+
+        <article class="audience-card">
+          <h3>Children &amp; Youth</h3>
+          <p>Learning and activities that build self-awareness, emotion regulation, empathy, and relationship skills</p>
+          <a href="programs.html#youth">Youth Programs</a>
+        </article>
+
+        <article class="audience-card">
+          <h3>Educators &amp; Schools</h3>
+          <p>Ready-to-use SEL lesson materials and professional development for classroom and school practice</p>
+          <a href="resources.html#teachers">Educator Resources</a>
+        </article>
+
+        <article class="audience-card">
+          <h3>Families &amp; Community</h3>
+          <p>Guidance and opportunities to support SEL at home and in the community</p>
+          <a href="resources.html#community">Family &amp; Community Resources</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ========== About Preview ========== -->
+    <section id="about-preview" aria-labelledby="about-preview-heading">
+      <div class="section-inner">
+        <h2 id="about-preview-heading">About Our Team</h2>
+        <p>
+          We are a team of experts in developmental psychology, educational psychology, and school counseling.
+          We research SEL models tailored to diverse school contexts, with the goal of supporting both
+          students' social-emotional growth and educators' professional development.
+        </p>
+        <ul class="about-highlights">
+          <li>Development and evaluation of school-based SEL programs</li>
+          <li>Professional development and coaching for educators</li>
+          <li>Measurement and research on youth social-emotional competence</li>
+        </ul>
+        <a href="about.html">Learn More</a>
+      </div>
+    </section>
+
+    <!-- ========== Core Research Areas ========== -->
+    <section id="research-areas" aria-labelledby="research-areas-heading">
+      <h2 id="research-areas-heading">Core Research Areas</h2>
+      <div class="research-grid">
+
+        <article>
+          <h3>Social-Emotional Competence Assessment</h3>
+          <p>Self-awareness, self-management, social awareness, relationship skills, and responsible decision-making</p>
+        </article>
+
+        <article>
+          <h3>School SEL Programs</h3>
+          <p>Grade-level SEL lessons and classroom activities for elementary, middle, and high school</p>
+        </article>
+
+        <article>
+          <h3>Educator Capacity Building</h3>
+          <p>SEL lesson design, positive classroom climate, and strategies for emotional support</p>
+        </article>
+
+        <article>
+          <h3>Policy &amp; Practice Partnerships</h3>
+          <p>Implementation and effectiveness research in collaboration with schools and education agencies</p>
+        </article>
+
+      </div>
+      <a href="research.html">View All Research</a>
+    </section>
+
+    <!-- ========== Featured Programs ========== -->
+    <section id="featured-programs" aria-labelledby="programs-heading">
+      <h2 id="programs-heading">Featured Programs</h2>
+      <div class="program-list">
+
+        <article class="program-card">
+          <h3><a href="programs.html#classroom-sel">Classroom SEL Curriculum</a></h3>
+          <p>Audience: Elementary &amp; secondary students | Format: 12–16 session lesson plans</p>
+        </article>
+
+        <article class="program-card">
+          <h3><a href="programs.html#teacher-workshop">Educator SEL Workshop</a></h3>
+          <p>Audience: Classroom &amp; specialist teachers | Format: Professional development &amp; workshops</p>
+        </article>
+
+        <article class="program-card">
+          <h3><a href="programs.html#peer-support">Peer Support Activities</a></h3>
+          <p>Audience: Middle &amp; high school students | Format: Peer mentoring &amp; group activities</p>
+        </article>
+
+      </div>
+      <a href="programs.html">View All Programs</a>
+    </section>
+
+    <!-- ========== Latest News ========== -->
+    <section id="latest-news" aria-labelledby="news-heading">
+      <h2 id="news-heading">Latest News</h2>
+      <ul class="news-list">
+        <li>
+          <time datetime="2026-06-15">Jun 15, 2026</time>
+          <a href="news.html#post-001">Registration Open: 2026 Educator SEL Workshop</a>
+        </li>
+        <li>
+          <time datetime="2026-05-20">May 20, 2026</time>
+          <a href="news.html#post-002">Middle School SEL Pilot Results Released</a>
+        </li>
+        <li>
+          <time datetime="2026-04-10">Apr 10, 2026</time>
+          <a href="news.html#post-003">New Publication on Social-Emotional Competence Assessment</a>
+        </li>
+      </ul>
+      <a href="news.html">More News</a>
+    </section>
+
+    <!-- ========== Resources Preview ========== -->
+    <section id="resources-preview" aria-labelledby="resources-heading">
+      <h2 id="resources-heading">Resources</h2>
+      <div class="resources-grid">
+
+        <article>
+          <h3>Educator Lesson Materials</h3>
+          <p>Lesson plans, activity sheets, slides, and assessment tools</p>
+          <a href="resources.html#lesson-plans">Browse</a>
+        </article>
+
+        <article>
+          <h3>Student Activity Sheets</h3>
+          <p>Worksheets for classroom and individual activities</p>
+          <a href="resources.html#worksheets">Browse</a>
+        </article>
+
+        <article>
+          <h3>Research Reports</h3>
+          <p>Study summaries and policy recommendations</p>
+          <a href="resources.html#reports">Browse</a>
+        </article>
+
+        <article>
+          <h3>Recommended Books &amp; Media</h3>
+          <p>Curated SEL learning resources</p>
+          <a href="resources.html#media">Browse</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ========== Collaboration ========== -->
+    <section id="collaboration" aria-labelledby="collaboration-heading">
+      <h2 id="collaboration-heading">Collaborate With Us</h2>
+      <p>
+        We welcome partnerships with schools, education agencies, and research institutions for
+        collaborative studies, field implementation, and program participation.
+      </p>
+      <a href="contact.html">Get in Touch</a>
+    </section>
+
+  </main>
+
+  <!-- ========== Footer ========== -->
+  <footer id="site-footer">
+    <div class="footer-inner">
+
+      <div class="footer-brand">
+        <p class="footer-title">SEL ASIA+</p>
+        <p class="footer-tagline">Advancing growth for children, youth, and educators</p>
+      </div>
+
+      <nav aria-label="Footer navigation">
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <address>
+        <p>Affiliation: [University Name], [Research Institute]</p>
+        <p>Address: 123 Example Street, City, State 00000</p>
+        <p>Email: <a href="mailto:sel-research@example.edu">sel-research@example.edu</a></p>
+        <p>Phone: <a href="tel:+1-555-123-4567">+1 (555) 123-4567</a></p>
+      </address>
+
+      <p class="footer-copy">&copy; 2026 SEL ASIA+. All rights reserved.</p>
+
+    </div>
+  </footer>
+
+  <script src="scripts/splash.js"></script>
+  <script src="scripts/main.js"></script>
+</body>
+</html>
